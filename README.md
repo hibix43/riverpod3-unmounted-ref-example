@@ -2,7 +2,7 @@
 
 Riverpod 3 の `UnmountedRefException` を再現するサンプルです。
 
-解説記事：（公開後に追記）
+解説記事：<https://zenn.dev/hibix/articles/78a6a7d0b81060>
 
 ## 動作環境
 
